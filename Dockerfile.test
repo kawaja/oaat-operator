@@ -1,5 +1,5 @@
 # Dockerfile.test - Simulates GitHub Actions environment for local testing
-FROM python:3.12-bookworm
+FROM python:3.15-bookworm
 
 # Install Python and basic dependencies (similar to GitHub Actions ubuntu-latest)
 RUN apt-get update && apt-get install -y \
