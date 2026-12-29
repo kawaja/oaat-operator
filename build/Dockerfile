@@ -1,4 +1,4 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.15.3-slim-trixie
 LABEL org.opencontainers.image.source=https://github.com/kawaja/oaat-operator
 LABEL org.opencontainers.image.description="Kubernetes 'one at a time' operator based on kopf"
 LABEL org.opencontainers.image.licenses=MIT

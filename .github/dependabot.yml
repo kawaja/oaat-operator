@@ -8,10 +8,19 @@ updates:
     assignees: [ "kawaja" ]
     labels: [ "dependencies" ]
 
+  - package-ecosystem: "docker"
+    directories: [ "/", "/build" ]
+    schedule:
+      interval: "weekly"
+    assignees: [ "kawaja" ]
+    labels: [ "dependencies" ]
+
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
     assignees: [ "kawaja" ]
     labels: [ "actions" ]
-
+    groups:
+      actions:
+        patterns: [ "*" ]
