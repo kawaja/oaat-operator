@@ -2,7 +2,14 @@
 version: 2
 updates:
   - package-ecosystem: "pip"
-    directory: "/"
+    directories: [ "/", "/requirements" ]
+    schedule:
+      interval: "weekly"
+    assignees: [ "kawaja" ]
+    labels: [ "dependencies" ]
+
+  - package-ecosystem: "docker"
+    directories: [ "/", "/build" ]
     schedule:
       interval: "weekly"
     assignees: [ "kawaja" ]
@@ -14,4 +21,6 @@ updates:
       interval: "weekly"
     assignees: [ "kawaja" ]
     labels: [ "actions" ]
-
+    groups:
+      actions:
+        patterns: [ "*" ]
